@@ -1,0 +1,45 @@
+{
+  "criteria": [
+    { "id": "r1", "text": "5+ years of experience in backend development", "type": "mandatory" },
+    { "id": "r2", "text": "Proficiency in Node.js or Python", "type": "mandatory" },
+    { "id": "r3", "text": "Experience with relational databases (PostgreSQL or MySQL)", "type": "mandatory" },
+    { "id": "r4", "text": "Bachelor's degree in Computer Science, Engineering, or a related technical field", "type": "mandatory" },
+    { "id": "r5", "text": "Familiarity with cloud platforms (AWS, GCP, or Azure)", "type": "preferred" },
+    { "id": "r6", "text": "Experience with Redis or other caching solutions", "type": "preferred" },
+    { "id": "r7", "text": "Strong written and verbal communication skills", "type": "neutral" }
+  ],
+  "candidates": [
+    {
+      "name": "Alice Fernandez",
+      "email": "alice@example.com",
+      "phone": "+1 555-0101",
+      "linkedin": "https://linkedin.com/in/alicefernandez",
+      "file": "alice-fernandez.pdf",
+      "requirements": {
+        "r1": { "outcome": "yes", "analysis": "Alice has 7 years of backend experience across two companies: Backend Engineer at Acme (2018–2022) and Senior Engineer at Beta (2022–present)." },
+        "r2": { "outcome": "yes", "analysis": "Node.js is listed prominently in her skills and referenced in multiple work history entries." },
+        "r3": { "outcome": "yes", "analysis": "PostgreSQL is mentioned in the Acme role where she designed the data model for the billing system." },
+        "r4": { "outcome": "yes", "analysis": "B.Sc. in Computer Science from University of Buenos Aires." },
+        "r5": { "outcome": "partial", "analysis": "AWS S3 and Lambda are mentioned in one project but no broader cloud platform experience is described." },
+        "r6": { "outcome": "no", "analysis": "No mention of Redis or any caching solution in the resume." },
+        "r7": { "outcome": "yes", "analysis": "Led cross-functional meetings and authored internal documentation; evidence of strong communication." }
+      }
+    },
+    {
+      "name": "Carlos Mendes",
+      "email": "carlos@example.com",
+      "phone": "+55 11 99999-0000",
+      "linkedin": "https://linkedin.com/in/carlosmendes",
+      "file": "carlos-mendes.pdf",
+      "requirements": {
+        "r1": { "outcome": "partial", "analysis": "Carlos has approximately 4 years of backend experience (Junior Developer at Delta 2020–2022, Backend Developer at Gamma 2022–present). Falls short of the 5-year threshold." },
+        "r2": { "outcome": "yes", "analysis": "Python is the primary language across all roles, with Django and FastAPI listed." },
+        "r3": { "outcome": "partial", "analysis": "MySQL is listed in the skills section but no work history entry specifically mentions database work or duration of use." },
+        "r4": { "outcome": "yes", "analysis": "B.Eng. in Software Engineering from Instituto Tecnológico de Monterrey." },
+        "r5": { "outcome": "yes", "analysis": "GCP (BigQuery, Cloud Run) used at Gamma for 2 years according to the job description." },
+        "r6": { "outcome": "yes", "analysis": "Redis is explicitly mentioned as part of the caching layer built at Gamma." },
+        "r7": { "outcome": "partial", "analysis": "No direct evidence of strong communication; works in a small team but no cross-functional or documentation activity described." }
+      }
+    }
+  ]
+}

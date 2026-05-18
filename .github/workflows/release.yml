@@ -1,0 +1,25 @@
+name: Release skill zip
+
+on:
+  push:
+    tags: ["resume-evaluator-v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  zip-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Claude.ai-compatible zip
+        run: |
+          mkdir -p dist
+          cp -r plugins/resume-evaluator/skills/resume-evaluator dist/resume-evaluator
+          (cd dist && zip -r resume-evaluator.zip resume-evaluator)
+
+      - name: Upload to release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/resume-evaluator.zip

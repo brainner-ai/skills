@@ -1,0 +1,8 @@
+{
+  "name": "resume-evaluator",
+  "description": "Evaluate a folder of PDF resumes against job criteria and generate an interactive HTML comparison report.",
+  "version": "1.0.0",
+  "author": { "name": "Brainner", "email": "hello@brainner.ai" },
+  "homepage": "https://www.brainner.ai",
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+.DS_Store
+*.html
+!examples/*.html
+.resume-eval/
+__pycache__/
+*.pyc
